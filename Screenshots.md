@@ -1,1 +1,1 @@
-Welcome to the LW-frontend wiki!
+Coming soon 📸
