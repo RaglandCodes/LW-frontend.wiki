@@ -2,6 +2,7 @@
 
 - The YouTube embeds won't be immediately placed. Rather, they'll be inserted when the user clicks on a video.
 This is so that the scripts that come with the embed won't unnecessarily running.
+- Content starts from the bottom of the phone so that it is easier to reach with thumb (Inspired by Samsung's One UI)
 
 ## 👎🏽
 - Front end
@@ -15,3 +16,4 @@ This is so that the scripts that come with the embed won't unnecessarily running
   - No tests
   - All available data is sent to the client (without pagination)
   - No rate limiting
+  - Failed cron-job. ([Glitch blocked ping services](https://glitch.com/glimmer/post/ping-services))
